@@ -1,0 +1,4 @@
+interface:
+  display_name: "OpenSFX"
+  short_description: "Render retro game effects and variations offline"
+  default_prompt: "Use $opensfx to choose and render chip sounds for my game."

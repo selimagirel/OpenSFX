@@ -1,0 +1,11 @@
+const fs = require('node:fs')
+const read = path => fs.readFileSync(path,'utf8')
+const font = fs.readFileSync('vendor/inter.woff2').toString('base64')
+const css = read('src/style.css').replace('FONT_DATA',font)
+const code = read('skills/opensfx/scripts/engine.js')+'\nconst scores='+read('skills/opensfx/scripts/scores.json')+';\n'+read('src/studio.js')
+const html = read('src/panel.html')
+  .replace('/*STYLE*/',()=>css)
+  .replace('/*ICONS*/',()=>read('vendor/icons.js'))
+  .replace('/*CODE*/',()=>code)
+  +'<!--'+read('vendor/inter-LICENSE')+read('vendor/icons-LICENSE')+'-->'
+fs.writeFileSync('index.html',html)

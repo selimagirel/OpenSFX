@@ -1,0 +1,24 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>OpenSFX • Pixel sound studio</title>
+<style>/*STYLE*/</style><script>/*ICONS*/</script>
+<header><svg width="32" height="32" viewBox="0 0 32 32" fill="#67f7cb"><path d="M0 13h4v6H0zM7 6h4v20H7zM14 1h4v30h-4zM21 9h4v14h-4zM28 13h4v6h-4z"/></svg><b>Open<span>SFX</span></b><em>Pixel sound studio</em><div></div><a href="https://x.com/SelimPy" target="_blank" rel="noopener">Built by Selim.py ↗</a><button id=save class=main><i data-lucide=download></i>Export WAV</button></header>
+<main>
+<aside id=library><h3><i data-lucide=layout-grid></i>Sounds <small id=count></small><button class="push icon" id=all title="Play filtered sounds"><i data-lucide=list-music></i></button></h3>
+<div class=search><i data-lucide=search></i><input id=q type=search aria-label="Search sounds" placeholder="Search sounds"></div>
+<div class=bar><select id=category aria-label="Category"></select><button id=stars title="Show favorites"><i data-lucide=star></i></button></div>
+<div id=grid></div></aside>
+<article>
+<section id=stage><div class=top><div><h1></h1><div id=tag></div></div><button class=push id=lines title="Toggle grid"><i data-lucide=grid-3x3></i></button><button id=focus title="Toggle expanded view"><i data-lucide=maximize></i></button></div>
+<div id=scope><canvas></canvas><div id=times></div></div>
+<div id=lanes></div>
+<div class=transport><button id=compare title="Audition factory sound"><i data-lucide=history></i>Original</button>
+<div class=player><button id=prev title="Previous sound"><i data-lucide=skip-back></i></button><button id=listen title="Play (Space)" class=main><i data-lucide=play></i></button><button id=stop title="Stop (Esc)"><i data-lucide=square></i></button><button id=next title="Next sound"><i data-lucide=skip-forward></i></button><button id=loop title="Loop"><i data-lucide=repeat></i></button></div>
+<div class=bar><i data-lucide=volume-2></i><input id=vol aria-label="Volume" type=range value=70></div></div>
+</section>
+<div id=variations><div class=bar><h3><i data-lucide=layers></i>Variations</h3><label class=push>Amount<input id=amount type=range min=10 max=100 value=50></label><output id=strength>50%</output><button id=mutate><i data-lucide=shuffle></i>Generate 6</button></div><div id=choices></div><div id=hint role=status></div></div>
+</article>
+<aside id=inspector><h3><i data-lucide=sliders-horizontal></i>Inspector<button id=reset class="push icon" title="Reset sound"><i data-lucide=rotate-ccw></i></button></h3>
+<div id=tabs><button>Shape</button><button>Voices</button><button>Color</button></div>
+<h4 id=group></h4><div id=knobs></div><p><i data-lucide=lock-keyhole></i>Lock a setting to keep it fixed when generating variations.</p>
+<div class=block><h4>Preset</h4><div class=bar><button id=store><i data-lucide=save></i>Save preset</button><button id=load><i data-lucide=folder-open></i>Load</button><input hidden type=file accept=".json" id=file></div></div>
+<div class=block><h4>Output</h4><div class=bar>WAV <span class=push>48 kHz · 16-bit · Mono</span></div><div class=bar>Duration <output class=push id=duration></output></div></div></aside></main>
+<script>/*CODE*/</script></html>
